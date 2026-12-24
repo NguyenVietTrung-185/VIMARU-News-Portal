@@ -215,3 +215,12 @@ docker compose up --build
 ```
 
 Bước này chỉ nhằm xác nhận cả 3 service chạy được và giao tiếp đúng trước khi tiến hành các mốc deploy ở mục 6.
+## DevOps Project
+This project is VMU News Portal.
+### Services
+-Frontend: React and Vite
+-Backend: Node.js and Express
+-Auth Service: Node.js and Express
+
+### Development
+The project is managed using Git and Github
